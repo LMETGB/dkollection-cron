@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T23:13:41Z",
+  "last_updated": "2026-12-10T11:28:16Z",
   "properties": {
     "cenote_del_mar": {
       "name": "Cenote Del Mar",
@@ -7,12 +7,6 @@
       "currency": "USD",
       "booking_url": "https://hotels.cloudbeds.com/reservation/czt5Yw",
       "dates": {
-        "2026-12-10": {
-          "available": true,
-          "rate": 2500.0,
-          "min_stay": 3,
-          "closed_to_arrival": false
-        },
         "2026-12-11": {
           "available": true,
           "rate": 3000.0,
@@ -490,12 +484,18 @@
           "min_stay": null
         },
         "2027-03-08": {
-          "available": false,
+          "available": true,
           "rate": 2700.0,
           "min_stay": 3,
           "closed_to_arrival": false
         },
         "2027-03-09": {
+          "available": false,
+          "rate": 2700.0,
+          "min_stay": 3,
+          "closed_to_arrival": false
+        },
+        "2027-03-10": {
           "available": false,
           "rate": 2700.0,
           "min_stay": 3,
@@ -1027,6 +1027,12 @@
           "closed_to_arrival": false
         },
         "2027-03-09": {
+          "available": true,
+          "rate": 900.0,
+          "min_stay": 2,
+          "closed_to_arrival": false
+        },
+        "2027-03-10": {
           "available": false,
           "rate": 900.0,
           "min_stay": 2,
