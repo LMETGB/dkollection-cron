@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T06:21:28Z",
+  "last_updated": "2026-12-16T02:33:18Z",
   "properties": {
     "cenote_del_mar": {
       "name": "Cenote Del Mar",
@@ -494,6 +494,12 @@
           "rate": 2700.0,
           "min_stay": 3,
           "closed_to_arrival": false
+        },
+        "2027-03-16": {
+          "available": false,
+          "rate": 2700.0,
+          "min_stay": 3,
+          "closed_to_arrival": false
         }
       }
     },
@@ -503,12 +509,6 @@
       "currency": "GBP",
       "booking_url": "https://hotels.cloudbeds.com/reservation/tir4Ge",
       "dates": {
-        "2026-12-15": {
-          "available": true,
-          "rate": 900.0,
-          "min_stay": 2,
-          "closed_to_arrival": false
-        },
         "2026-12-16": {
           "available": true,
           "rate": 900.0,
@@ -1030,6 +1030,12 @@
           "closed_to_arrival": false
         },
         "2027-03-15": {
+          "available": true,
+          "rate": 900.0,
+          "min_stay": 2,
+          "closed_to_arrival": false
+        },
+        "2027-03-16": {
           "available": false,
           "rate": 900.0,
           "min_stay": 2,
