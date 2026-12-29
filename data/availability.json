@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T20:40:48Z",
+  "last_updated": "2026-12-29T03:31:47Z",
   "properties": {
     "cenote_del_mar": {
       "name": "Cenote Del Mar",
@@ -484,7 +484,7 @@
           "closed_to_arrival": false
         },
         "2027-03-25": {
-          "available": false,
+          "available": true,
           "rate": 2700.0,
           "min_stay": 5,
           "closed_to_arrival": false
@@ -502,6 +502,12 @@
           "closed_to_arrival": false
         },
         "2027-03-28": {
+          "available": false,
+          "rate": 2700.0,
+          "min_stay": 5,
+          "closed_to_arrival": false
+        },
+        "2027-03-29": {
           "available": false,
           "rate": 2700.0,
           "min_stay": 5,
@@ -1033,12 +1039,18 @@
           "closed_to_arrival": false
         },
         "2027-03-27": {
-          "available": false,
+          "available": true,
           "rate": 1700.0,
           "min_stay": 3,
           "closed_to_arrival": false
         },
         "2027-03-28": {
+          "available": false,
+          "rate": 1500.0,
+          "min_stay": 3,
+          "closed_to_arrival": false
+        },
+        "2027-03-29": {
           "available": false,
           "rate": 1500.0,
           "min_stay": 3,
